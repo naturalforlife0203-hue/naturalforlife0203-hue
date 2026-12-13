@@ -1,9 +1,9 @@
 <div align="center">
-  <!-- Header tối giản, không gắn username -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1e1e2e&height=110&section=header&text=Academic%20%26%20Coursework%20Archive&fontSize=26&fontColor=cdd6f4&fontAlignY=45&desc=Information%20Technology%20Student&descAlignY=72&descSize=14" width="100%" />
+  <!-- Dùng Typing SVG ổn định thay cho banner cũ hay bị lỗi tải -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Academic+%26+Coursework+Archive;Information+Technology+Student+%40+VKU" alt="Header" />
 </div>
 
-<br/>
+<hr/>
 
 <table>
   <tr>
